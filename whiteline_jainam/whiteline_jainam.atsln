@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Atmel Studio Solution File, Format Version 11.00
+Project("{54F91283-7BC4-4236-8FF9-10F437C3AD48}") = "whiteline_jainam", "whiteline_jainam\whiteline_jainam.cproj", "{2510D079-AF1D-4511-A7B6-37E1DC3469FC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|AVR = Debug|AVR
+		Release|AVR = Release|AVR
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2510D079-AF1D-4511-A7B6-37E1DC3469FC}.Debug|AVR.ActiveCfg = Debug|AVR
+		{2510D079-AF1D-4511-A7B6-37E1DC3469FC}.Debug|AVR.Build.0 = Debug|AVR
+		{2510D079-AF1D-4511-A7B6-37E1DC3469FC}.Release|AVR.ActiveCfg = Release|AVR
+		{2510D079-AF1D-4511-A7B6-37E1DC3469FC}.Release|AVR.Build.0 = Release|AVR
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
